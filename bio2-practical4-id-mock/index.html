@@ -70,7 +70,7 @@ function setup(){
   clearInterval(timerId);
   const chips=(k,vals)=>vals.map(([v,l])=>`<button class="chip" data-k="${k}" data-v="${v}" aria-pressed="${OPT[k]===v}">${l}</button>`).join('');
   const nf=DATA.filter(d=>d.sec==='fish').length,na=DATA.length-nf;
-  app.innerHTML=`<h1>Practicum IV ID Mock</h1>
+  app.innerHTML=`<h1>Practicum IV ID Mock</h1><p style="margin:4px 0 0"><a href="../bio2-meek-mammal-drill/">Practicum V: Meek Museum mammal drill</a></p>
   <p class="sub">Specimen ID only: you see a photo, you type its name. Names follow the printed Practicum IV guide. ${DATA.length} specimens (${nf} fish, ${na} amphibians &amp; reptiles).</p>
   <div class="card">
    <label class="lbl">Which lab</label><div class="row">${chips('sec',[['both','Both'],['fish','Lab 7: Chordates to fish'],['ar','Lab 8: Amphibians &amp; reptiles']])}</div>
